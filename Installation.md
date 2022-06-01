@@ -2,7 +2,7 @@
 
 The database used is mariadb. Therefore the connection Drivers are different and they need to be downloaded. And added to the project in eclipse.
 For the rest the database has to be initialized with the following:
-'''
+```
 CREATE TABLE user (
 	name varchar(50)  NOT NULL,
 	surname varchar(50) NOT NULL,
@@ -10,7 +10,7 @@ CREATE TABLE user (
 	password varchar(50) NOT NULL,
 	CONSTRAINT user_PK PRIMARY KEY (email)
 );
-'''
+```
 ```
 CREATE TABLE mail (
 	sender varchar(50) NOT NULL,
