@@ -54,6 +54,7 @@ IF YOU WANT TO CREATE A NEW PROJECT
 2) Name your project as you want (e.g. ExamProject) -> click Next two times -> Thick 'Generate web.xml deployment descriptor' -> click Finish
 3) Right click on the newly created project -> Build path -> Configure build path...
 4) Go to Libraries -> Click on classpath -> Add External Jars... -> Add the file "servlet-api.jar" from lib directory inside the Apache Tomcat folder
+5) Download the driver of MariaDB [link]("https://mariadb.org/download/?t=connector&p=connector-java&r=2.7.3&os=source&pkg=java-source-jar&m=archive") and add it to the web app libraries in the eclipse project as well as to the PATH as done previously at point 4.
 
 --- You're ready now to build your Web Application using Java and Tomcat! ---
 
