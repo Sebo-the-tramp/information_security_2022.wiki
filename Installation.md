@@ -23,6 +23,14 @@ CREATE TABLE mail (
 );
 ```
 
+```
+CREATE TABLE tokens (
+	token varchar(20) NOT NULL,
+	email varchar(50) NOT NULL,
+	CONSTRAINT mail_token_FK FOREIGN KEY (email) REFERENCES user(email)	
+);
+```
+
 
 # ENVIRONMENT SETUP
 
