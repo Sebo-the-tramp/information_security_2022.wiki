@@ -1,5 +1,7 @@
 # Video recordings
 
+NOTE: the videos are in the _secured_ branch
+
 This is a small description of how the videos are divided into the folders.
 
 ## Working of the application before
