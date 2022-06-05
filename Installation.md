@@ -7,7 +7,8 @@ CREATE TABLE user (
 	name varchar(50)  NOT NULL,
 	surname varchar(50) NOT NULL,
 	email varchar(50) NOT NULL,
-	password varchar(50) NOT NULL,
+	password varchar(120) NOT NULL,
+	public_key varchar(620) NOT NULL,
 	CONSTRAINT user_PK PRIMARY KEY (email)
 );
 ```
@@ -17,6 +18,7 @@ CREATE TABLE mail (
 	receiver varchar(50) NOT NULL,
 	subject varchar(100) NULL,
 	body text NOT NULL,
+	signature varchar (120),
 	t DATETIME NOT NULL,
 	CONSTRAINT mail_FK FOREIGN KEY (sender) REFERENCES user(email),
 	CONSTRAINT mail_FK_1 FOREIGN KEY (receiver) REFERENCES user(email)
@@ -27,7 +29,8 @@ CREATE TABLE mail (
 CREATE TABLE tokens (
 	token varchar(20) NOT NULL,
 	email varchar(50) NOT NULL,
-	CONSTRAINT mail_token_FK FOREIGN KEY (email) REFERENCES user(email)	
+	CONSTRAINT mail_token_FK FOREIGN KEY (email) REFERENCES user(email),
+	CONSTRAINT token_PK PRIMARY KEY (email,token)
 );
 ```
 
