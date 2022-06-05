@@ -33,7 +33,17 @@ CREATE TABLE tokens (
 	CONSTRAINT token_PK PRIMARY KEY (email,token)
 );
 ```
+The following are the settings for the DATABASE connection
 
+The user is root, and the password is just an arbitrary, not considered SECURE. It was just for testing purpose.
+Also the fact that the user shouldn't be the root is also know, but for the same reason.
+
+```
+private static final String USER = "root";
+private static final String PWD = "MyN3wP4ssw0rd";
+private static final String DRIVER_CLASS = "org.mariadb.jdbc.Driver";
+private static final String DB_URL = "jdbc:mariadb://localhost:3306/examDB?encrypt=true;trustServerCertificate=true;";
+```
 
 # ENVIRONMENT SETUP
 
