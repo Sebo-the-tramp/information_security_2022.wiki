@@ -10,7 +10,8 @@ For the CSRF attack, I was able to send an email from an unauthorized party such
 
 The second big pitfall that I found was in the implementation of the cryptography algorithm. The fact that the public and private key were not of an adequate size were the attack vector to find the private key, and therefore to be able to decrypt any message that could be intercepted.
 
-_NOTE_ Since the bad implementation of the generation of the keys, it is a consequences that also the digital signature is exposed. Since the key for encrypting is exposed, someone does not even need to use the birthday attack. One can just change the message, change the message digest and then encrypt with the discovered private key and then pretend to be the real sender.
+_NOTE:_ 
+Since the bad implementation of the generation of the keys, it is a consequences that also the digital signature is exposed. Since the key for encrypting is exposed, someone does not even need to use the birthday attack. One can just change the message, change the message digest and then encrypt with the discovered private key and then pretend to be the real sender.
 
 This 2 successfully attacks are explained better in the folder ./cracking_server_group_Simon_Gschnell
 
